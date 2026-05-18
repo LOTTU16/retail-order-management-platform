@@ -1,4 +1,4 @@
- name: Retail order management project
+name: Retail order management project
 
 on:
   push:
